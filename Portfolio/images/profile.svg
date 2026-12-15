@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title description">
+  <title id="title">Profile photo placeholder</title>
+  <desc id="description">A simple illustrated portrait placeholder. Replace this file with your own profile photo.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf2fc"/>
+      <stop offset="1" stop-color="#cfdef0"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#234b7d"/>
+      <stop offset="1" stop-color="#10233f"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#background)"/>
+  <circle cx="300" cy="275" r="205" fill="#ffffff" opacity=".36"/>
+  <path d="M92 600c19-117 93-186 208-186s189 69 208 186" fill="url(#shirt)"/>
+  <path d="M240 402h120v66c0 33-27 60-60 60s-60-27-60-60z" fill="#bd8063"/>
+  <ellipse cx="300" cy="275" rx="133" ry="159" fill="#d79b78"/>
+  <path d="M169 279c-15-106 28-195 133-195 104 0 143 72 133 190-22-12-43-36-55-67-49 41-124 57-207 56z" fill="#142237"/>
+  <path d="M166 263c-18 17-11 60 8 73m260-73c18 17 11 60-8 73" fill="#ce8f6e"/>
+  <path d="M246 289h25m58 0h25" stroke="#27364c" stroke-width="8" stroke-linecap="round"/>
+  <path d="M280 349c12 10 28 10 40 0" fill="none" stroke="#9e5e50" stroke-width="7" stroke-linecap="round"/>
+  <path d="M224 261c10-9 24-12 38-9m76 0c14-3 28 0 38 9" fill="none" stroke="#142237" stroke-width="8" stroke-linecap="round"/>
+  <path d="M259 486l41 36 41-36 37 114H222z" fill="#ffffff" opacity=".92"/>
+  <path d="M300 522l-23 27 23 51 23-51z" fill="#3c70ae"/>
+  <text x="300" y="575" fill="#ffffff" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" text-anchor="middle" opacity=".82">ADD YOUR PHOTO</text>
+</svg>
